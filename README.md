@@ -48,3 +48,6 @@ ruta “/cart”. (2 puntos)
 ```diff
 - R: deje las actuales, pero profile y 404 las deje sin link de naveacion en el Navigation.jsx " lo cambie por que me provocaba conflicto el nombre Navbar"
 ``
+
+se agrega el deploy del desafio 5.
+https://sebazuniga1981.github.io/pizzeria-mamma-mia-v/
